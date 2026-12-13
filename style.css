@@ -1,0 +1,179 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(
+        ellipse at center,
+        #393044,
+        #252033 55%,
+        #14121e
+    );
+    color: #eee1d8;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow-x: hidden;
+}
+
+/* Stars */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.6;
+    background-image:
+        radial-gradient(1px 1px at 10% 20%, #eee3d5 90%, transparent),
+        radial-gradient(1px 1px at 25% 70%, #d8c9dc 90%, transparent),
+        radial-gradient(2px 2px at 80% 25%, #eee3d5 90%, transparent),
+        radial-gradient(1px 1px at 65% 80%, #eee3d5 90%, transparent),
+        radial-gradient(1px 1px at 45% 15%, #d8c9dc 90%, transparent);
+    background-size: 350px 350px;
+}
+
+/* Header */
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 28px 7%;
+}
+
+.logo {
+    color: #eee1d8;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* Main */
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+}
+
+.hero {
+    text-align: center;
+    max-width: 750px;
+}
+
+/* Moon */
+
+.moon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 40px;
+    border-radius: 50%;
+    background: #e8d9c9;
+    position: relative;
+    box-shadow: 0 0 35px rgba(220, 196, 190, 0.12);
+}
+
+.moon::after {
+    content: "";
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    top: -8px;
+    left: 20px;
+    border-radius: 50%;
+    background: #30283e;
+}
+
+/* Text */
+
+.eyebrow {
+    color: #c7aebe;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(45px, 8vw, 82px);
+    line-height: 1.1;
+    font-weight: normal;
+}
+
+h1 span {
+    color: #c9afc0;
+    font-style: italic;
+}
+
+.description {
+    margin-top: 25px;
+    color: #c2b5b9;
+    font-size: 16px;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 13px 26px;
+    border: 1px solid rgba(221, 197, 207, 0.45);
+    border-radius: 3px;
+    color: #e8dce0;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: rgba(205, 175, 194, 0.12);
+    border-color: #d9b8c9;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    header {
+        padding: 22px 6%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .moon {
+        width: 62px;
+        height: 62px;
+        margin-bottom: 35px;
+    }
+
+    .moon::after {
+        width: 58px;
+        height: 58px;
+        top: -7px;
+        left: 16px;
+    }
+
+    .eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    h1 {
+        font-size: clamp(39px, 10vw, 55px);
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .button {
+        margin-top: 28px;
+        padding: 13px 22px;
+    }
+}
